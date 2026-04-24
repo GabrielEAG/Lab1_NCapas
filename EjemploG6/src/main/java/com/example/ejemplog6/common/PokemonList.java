@@ -1,7 +1,6 @@
 package com.example.ejemplog6.common;
 
 import com.example.ejemplog6.domain.entities.Pokemon;
-import com.example.ejemplog6.domain.entities.Producto;
 import org.springframework.stereotype.Component;
 import java.util.ArrayList;
 import java.util.List;

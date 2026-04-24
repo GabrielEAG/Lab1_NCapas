@@ -1,7 +1,6 @@
 package com.example.ejemplog6;
 
 import com.example.ejemplog6.services.PokemonService;
-import com.example.ejemplog6.services.ProductService;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
